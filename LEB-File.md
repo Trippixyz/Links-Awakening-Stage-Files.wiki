@@ -20,7 +20,7 @@
 |Offset|Size|Description|
 |------|----|-----------|
 |0x00  |4   |Block Size|
-|0x04  |16 per Unk1Item|kekw|
+|0x04  |16 per Unk1Item|[Unk1 Items](https://github.com/Trippixyz/Links-Awakening-Stage-Files/wiki/LEB-File#unk1-item)|
 
 ### Unk1 Item(?)
 |Offset|Size|Description|
