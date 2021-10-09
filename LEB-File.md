@@ -4,7 +4,6 @@
 |Offset|Size|Description|
 |------|----|-----------|
 |0x00  |2   |Magic Number (0x3D01)|
-
 ## Unk0 Block
 |Offset|Size|Description|
 |------|----|-----------|
@@ -12,7 +11,18 @@
 |0x04  |4   |unknown(?)|
 |0x08  |4 per Unk0 Item| [Unk0 Items](https://github.com/Trippixyz/Links-Awakening-Stage-Files/wiki/LEB-File#unk0-itemcolor)|
 
-## Unk0 Item(Color?)
+### Unk0 Item(Color?)
 |Offset|Size|Description|
 |------|----|-----------|
 |0x00  |4   |Unknown Purpose(RGBA Color?)|
+
+## Unk1 Block
+|Offset|Size|Description|
+|------|----|-----------|
+|0x00  |4   |Block Size|
+|0x04  |16 per Unk1Item|kekw|
+
+### Unk1 Item(?)
+|Offset|Size|Description|
+|------|----|-----------|
+|0x00  |16  |Unknown(?)|
