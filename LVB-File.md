@@ -15,7 +15,7 @@
 ### Unk0 Item(Color?)
 |Offset|Size|Description|
 |------|----|-----------|
-|0x00  |4   |Unknown Purpose(RGBA Color?)|
+|0x00  |4   |unknown(RGBA Color?)|
 
 ## Unk1 Block
 |Offset|Size|Description|
@@ -34,7 +34,7 @@
 |------|----|-----------|
 |0x00  |4   |Block Size|
 |0x04  |4   |unknown(?)|
-|0x08  |4 per Unk2Item||
+|0x08  |4 per Unk2Item|[Unk2 Items](https://github.com/Trippixyz/Links-Awakening-Stage-Files/wiki/LVB-File#unk2-item)|
 
 ### Unk2 Item(?)
 |Offset|Size|Description|
